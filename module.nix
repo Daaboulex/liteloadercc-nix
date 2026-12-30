@@ -1,6 +1,7 @@
 {
   config,
   lib,
+  osConfig,
   pkgs,
   ...
 }:
@@ -70,6 +71,12 @@ in
     };
 
     home.packages = [ cfg.finalPackage ];
+
+    warnings = lib.optional (osConfig != null && !osConfig.programs.nix-ld.enable) ''
+      programs.liteloadercc: Claude downloads Claude Code and uv as ordinary Linux programs, and
+      NixOS starts those only with programs.nix-ld.enable = true. Without it Claude Code sessions
+      in the app do not start.
+    '';
 
     xdg.configFile = lib.listToAttrs (
       map (plugin: {

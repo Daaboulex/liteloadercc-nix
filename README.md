@@ -74,7 +74,10 @@ plugins and their state, and has a switch for each plugin. A switch takes effect
 - The update button on LiteLoaderCC's page cannot write. The plugins are links into the Nix store,
   so a new version comes through this flake.
 - The module takes the app itself, `pkgs.llm-agents.claude-desktop.unwrapped`, not the FHS
-  environment around it.
+  environment around it, in which `sudo` does not work. Claude downloads Claude Code and `uv` as
+  ordinary Linux programs, so on NixOS turn on `programs.nix-ld.enable`; the module warns without
+  it. The virtual machine of Cowork looks for its firmware and `virtiofsd` under `/usr`, where
+  only that environment puts them.
 - LiteLoaderCC's first start would add privacy switches to the `settings.json` of Claude Code. The
   module prevents that unless you set `claudeCodePrivacyDefaults`.
 - The loader writes a log that holds the app's command line to `liteloadercc-loader.log` in the
