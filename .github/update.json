@@ -1,0 +1,18 @@
+{
+  "package": "liteloadercc",
+  "description": "LiteLoaderCC packaged for NixOS - plugin loader for the Claude desktop app, with plugins and a Home Manager module",
+  "topics": [
+    "nix",
+    "nixos",
+    "flake",
+    "home-manager",
+    "liteloadercc",
+    "claude-desktop",
+    "electron",
+    "plugins"
+  ],
+  "upstream": {
+    "type": "custom"
+  },
+  "versionFile": "sources.json"
+}

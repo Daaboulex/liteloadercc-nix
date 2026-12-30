@@ -1,0 +1,32 @@
+{
+  "liteloadercc": {
+    "owner": "LiteLoaderCC",
+    "repo": "LiteloaderCC",
+    "version": "1.3.4",
+    "hash": "sha256-SCj8ppYp7WYO5LJ4CxmrVTi5ML855sfR9GVHLcaO7HQ=",
+    "reviewed": {
+      "version": "1.3.4",
+      "hash": "sha256-SCj8ppYp7WYO5LJ4CxmrVTi5ML855sfR9GVHLcaO7HQ="
+    }
+  },
+  "network-inspector": {
+    "owner": "LiteLoaderCC",
+    "repo": "LiteloaderCC-NetworkInspector",
+    "version": "1.2.2",
+    "hash": "sha256-y2vmAO86YK9ycIgJ6PRf7D0ah/CnVGQ1RQsMgL+f7Vs=",
+    "reviewed": {
+      "version": "1.2.2",
+      "hash": "sha256-y2vmAO86YK9ycIgJ6PRf7D0ah/CnVGQ1RQsMgL+f7Vs="
+    }
+  },
+  "devtools": {
+    "owner": "LiteLoaderCC",
+    "repo": "LiteloaderCC-Devtools",
+    "version": "1.1.2",
+    "hash": "sha256-4OSfz9cnSZq4fubwHLjVPMkmElPnkWmddIW03H7H8lw=",
+    "reviewed": {
+      "version": "1.1.2",
+      "hash": "sha256-4OSfz9cnSZq4fubwHLjVPMkmElPnkWmddIW03H7H8lw="
+    }
+  }
+}
