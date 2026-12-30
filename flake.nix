@@ -156,6 +156,7 @@
           checks.gui-starts-bare = inputs.std.lib.guiStartsBare {
             inherit pkgs;
             app = pkgs.claude-desktop-liteloadercc;
+            absent."libva.so.2" = "Chromium decodes video with it, and the app's own package leaves it out";
           };
           checks.first-start-leaves-claude-code-alone = firstStart {
             name = "first-start-leaves-claude-code-alone";
